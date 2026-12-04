@@ -90,6 +90,12 @@ h3 { font-size: 1.4rem; letter-spacing: -.025em; }
 .project-page { padding-block: 3rem; }
 .project-page > h1 { margin-top: 1rem; }
 
+.project .dashboard-link {
+  display: block;
+  margin: 0;
+  border-radius: .5rem;
+}
+
 .dashboard {
   display: block;
   width: 100%;

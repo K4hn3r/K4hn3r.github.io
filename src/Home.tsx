@@ -42,13 +42,15 @@ export function Home({ pathname }: { pathname: string }) {
                 </ul>
                 <a href="/projects/mini-siem/">Case study</a>
               </div>
-              <img
-                className="dashboard"
-                src="/assets/siem-dashboard.png"
-                alt="Barbie’s DreamSOC dashboard with alert totals, incident status, a trend chart, and recent high-priority alerts"
-                width="1917"
-                height="962"
-              />
+              <a className="dashboard-link" href="https://siem.kahner.dev" aria-label="Open the live Barbie’s DreamSOC dashboard">
+                <img
+                  className="dashboard"
+                  src="/assets/siem-dashboard.png"
+                  alt="Barbie’s DreamSOC dashboard with alert totals, incident status, a trend chart, and recent high-priority alerts"
+                  width="1917"
+                  height="962"
+                />
+              </a>
             </article>
             <article className="project">
               <span className="project-icon server-icon" aria-hidden="true"><i /><i /></span>
