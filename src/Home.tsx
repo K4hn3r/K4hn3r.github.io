@@ -1,5 +1,4 @@
 import { projects, ProjectPage } from "./Projects";
-import { SiemPreview } from "./SiemPreview";
 
 export function Home({ pathname }: { pathname: string }) {
   const path = pathname.replace(/\/index\.html$/, "").replace(/\/$/, "");
@@ -43,7 +42,13 @@ export function Home({ pathname }: { pathname: string }) {
                 </ul>
                 <a href="/projects/mini-siem/">Case study</a>
               </div>
-              <SiemPreview />
+              <img
+                className="dashboard"
+                src="/assets/siem-dashboard.svg"
+                alt="Barbie’s DreamSOC dashboard with alert totals, incident status, a trend chart, and recent high-priority alerts"
+                width="960"
+                height="482"
+              />
             </article>
             <article className="project">
               <span className="project-icon server-icon" aria-hidden="true"><i /><i /></span>
