@@ -44,10 +44,10 @@ export function Home({ pathname }: { pathname: string }) {
               </div>
               <img
                 className="dashboard"
-                src="/assets/siem-dashboard.svg"
+                src="/assets/siem-dashboard.png"
                 alt="Barbie’s DreamSOC dashboard with alert totals, incident status, a trend chart, and recent high-priority alerts"
-                width="960"
-                height="482"
+                width="1917"
+                height="962"
               />
             </article>
             <article className="project">
