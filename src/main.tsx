@@ -3,6 +3,6 @@ import { Home } from "./Home";
 
 const root = document.getElementById("root");
 
-if (root) {
-  createRoot(root).render(<Home />);
+if (root && !root.hasChildNodes()) {
+  createRoot(root).render(<Home pathname={window.location.pathname} />);
 }

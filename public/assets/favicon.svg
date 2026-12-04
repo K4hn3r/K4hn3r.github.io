@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#1f1c18"/>
-  <text x="32" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="#ece5d8" text-anchor="middle" dominant-baseline="central">KR</text>
+  <rect width="64" height="64" rx="12" fill="#0b0d11"/>
+  <path d="M13 18h6v17l9-10h7L25 36l11 10h-8l-9-9v9h-6zM37 25h6v3c2-3 5-4 9-3v6c-5-1-9 2-9 7v8h-6z" fill="#f2f4f8" transform="translate(-3)"/>
+  <circle cx="53" cy="43" r="3.5" fill="#789dff"/>
 </svg>
