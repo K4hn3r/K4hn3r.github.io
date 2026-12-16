@@ -21,7 +21,7 @@ export function Home({ pathname }: { pathname: string }) {
           <p className="availability">Open to opportunities</p>
           <p className="intro">Hey, I&apos;m Kahner.</p>
           <h1 id="hero-title">Building software.<br /><span>Solving problems.</span></h1>
-          <p className="summary">Recent Computer Science graduate (B.S., Sam Houston State University, December 2026) with an interest in full-stack development, systems, and the infrastructure behind them.</p>
+          <p className="summary">Recent graduate (B.S., Sam Houston State University, December 2026) with a double major in Software Engineering and Computing Science with a focus on Information Systems and an interest in full-stack development, systems, and the infrastructure behind them.</p>
           <div className="actions">
             <a className="button primary" href="#work">Explore my work</a>
             <a className="button" href="https://github.com/K4hn3r">GitHub</a>
@@ -72,7 +72,7 @@ export function Home({ pathname }: { pathname: string }) {
         <section className="info" id="about" aria-labelledby="about-title">
           <p className="eyebrow">02 / About me</p>
           <h2 id="about-title">Curiosity drives everything I build.</h2>
-          <p>I&apos;m a recent Computer Science graduate of Sam Houston State University. I enjoy understanding how things work, from the applications people interact with to the infrastructure that makes them possible.</p>
+          <p>I&apos;m a recent graduate of Sam Houston State University with a double major in Software Engineering and Computing Science with a focus on Information Systems. I enjoy understanding how things work, from the applications people interact with to the infrastructure that makes them possible.</p>
           <p>In my own time, I experiment with self-hosted infrastructure, hardware, and software projects that challenge me to learn something new.</p>
           <dl className="about-facts">
             <div><dt>Education</dt><dd>Sam Houston State University</dd></div>
